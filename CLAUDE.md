@@ -101,7 +101,7 @@ linked file; do not act against one of them without reading it first.
 9. **Read equations off the printed PDF page as images**, not from the text layer — the math font has no `ToUnicode` CMap and extracted text silently loses decimal points. → `docs/dielectric-stress.md`
 
 The authorities for the physics are **DelVecchio, *Transformer Design Principles*** (ch. 12 series capacitance, ch. 13 breakdown)
-and **Kulkarni & Khaparde, *Transformer Engineering*** (ch. 7 shunt terms). Both PDFs live in `~/Documents/MyProjects/Claude/`.
+and **Kulkarni & Khaparde, *Transformer Engineering*** (ch. 7 shunt terms). Both PDFs live in `~/Developer/MyProjects/Claude/`.
 
 ## Concurrency
 

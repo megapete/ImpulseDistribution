@@ -82,7 +82,7 @@ actor Segment: Equatable /*, Hashable */ {
     
     // MARK: Static ring geometry (Weidmann drawing EHV00112-2 rev 2, "NOTCHED STATIC RING")
     //
-    // The drawing is ~/Documents/MyProjects/Claude/EHV00112_REV_2-SHT_1(Static_Rings).pdf. It leaves ID, OD, T, T1, R1, R2, L, LR
+    // The drawing is ~/Developer/MyProjects/Claude/EHV00112_REV_2-SHT_1(Static_Rings).pdf. It leaves ID, OD, T, T1, R1, R2, L, LR
     // and LV to the engineer; the four constants below are the house values, and they are treated as fixed rather than as
     // per-design inputs because nothing in a design file carries them.
     //

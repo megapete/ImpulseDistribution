@@ -161,7 +161,7 @@ field is read at the copper radius and the oil's at the paper's outer radius. An
 
 `DielectricStress.CornerRadius(thickness:width:)` reads the radius off **Essex *Magnet Wire / Winding Wire Engineering Data* p. 54**
 ("RECTANGULAR, BARE WIRE — DIMENSIONAL LIMITS"), which cites **ASTM B 48**, so it is the industry limit rather than one shop's
-practice. The PDF is `~/Documents/MyProjects/Claude/EssexCornerRadius.pdf`. It takes the **bare strand's own two dimensions**
+practice. The PDF is `~/Developer/MyProjects/Claude/EssexCornerRadius.pdf`. It takes the **bare strand's own two dimensions**
 (`TurnData.strandRadial`/`strandAxial`) — not the turn, not the cable: a CTC presents each strand's corner to the gap. `StressSite`
 and `StressCheck` both carry the radius that was used, and the report shows it as a tooltip on the two corner columns.
 
@@ -194,7 +194,7 @@ means not represented, which is the honest answer.
 
 ## Static rings are Weidmann EHV00112-2, and they are not smooth (2026-08-10)
 
-The drawing is `~/Documents/MyProjects/Claude/EHV00112_REV_2-SHT_1(Static_Rings).pdf` ("NOTCHED STATIC RING"). It leaves the
+The drawing is `~/Developer/MyProjects/Claude/EHV00112_REV_2-SHT_1(Static_Rings).pdf` ("NOTCHED STATIC RING"). It leaves the
 dimensions to the engineer; the house values live as constants in `Segment.swift`, since no design file carries them:
 
 | | | |

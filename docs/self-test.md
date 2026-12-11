@@ -339,7 +339,7 @@ again makes none, and that changing it to 1 loop and back removes and restores a
 
 ## `T0223-multistart`: the first model with a multi-start winding
 
-No design in the fixture set has one, so `T0223_MS_AndIn.txt` (kept in `~/Documents/MyProjects/Claude/T223/`) is `T0223_AndIn.txt`
+No design in the fixture set has one, so `T0223_MS_AndIn.txt` (kept in `~/Developer/MyProjects/Claude/T223/`) is `T0223_AndIn.txt`
 with **coil 3's column edited** and nothing else: turns 71 → 48 (lines 11-13), spiral N → Y (15), double-stack Y → N (16),
 multi-start N → Y (17), axial sections 32 → 1 (18), axial cables 1 → 8 (28), strand axial 0.375″ → 0.25″ (32). That is 8 starts of
 6 turns, keeping T0223's 0.118″ × 1.5″ key spacers (20 columns) between revolutions. **The file's lines end in `\n\r`**, so edit it

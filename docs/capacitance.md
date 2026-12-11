@@ -6,7 +6,7 @@ wound-in shields, interleaving, τ_p or the shunt terms.
 The capacitance matrix is built by `Segment.SeriesCapacitance` (the series capacitance of each segment) and
 `PhaseModel.CalculateCapacitanceMatrix` (shunt capacitances + assembly). The authorities are **DelVecchio, *Transformer Design
 Principles*, chapter 12** for everything series/disc-related, and **Kulkarni & Khaparde, *Transformer Engineering*, chapter 7**
-for the coil-to-tank and phase-to-phase terms. Both PDFs live in `~/Documents/MyProjects/Claude/`. A full conformance audit was
+for the coil-to-tank and phase-to-phase terms. Both PDFs live in `~/Developer/MyProjects/Claude/`. A full conformance audit was
 done 2026-08-02/03; see `TODO.md` for what is still known to deviate.
 
 | quantity | equation | where |

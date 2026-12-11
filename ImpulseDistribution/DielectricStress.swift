@@ -133,7 +133,7 @@ enum DielectricStress {
     /// DIMENSIONAL LIMITS", the table headed "RADII IN INCHES AND MM (In Inches of Corners of Square and
     /// Rectangular Wire)". Essex in turn cites ASTM B 48 (soft rectangular and square bare copper wire),
     /// so these are the industry limits rather than one supplier's practice. The document is
-    /// `~/Documents/MyProjects/Claude/EssexCornerRadius.pdf`.
+    /// `~/Developer/MyProjects/Claude/EssexCornerRadius.pdf`.
     ///
     /// The table is two-dimensional - the radius depends on BOTH strand dimensions, and strongly. A
     /// 4 x 10 mm strand gets 0.81 mm while a 6 x 10 mm strand gets 1.02 mm and a 12 x 25 mm strand gets

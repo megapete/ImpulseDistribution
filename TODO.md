@@ -10,7 +10,7 @@ Item numbers are stable and are cited from elsewhere in the repo; do not renumbe
 ## Capacitance
 
 From the conformance audit against DelVecchio *Transformer Design Principles* ch. 12 and Kulkarni &
-Khaparde *Transformer Engineering* ch. 7 (2026-08-02/03). Both PDFs are in `~/Documents/MyProjects/Claude/`.
+Khaparde *Transformer Engineering* ch. 7 (2026-08-02/03). Both PDFs are in `~/Developer/MyProjects/Claude/`.
 
 Everything below is a **known** deviation. The audit found the disc path otherwise faithful: 12.47, 12.49,
 12.50, 12.52, 12.53/12.54, 12.62 and 12.63 are all implemented correctly, and 12.52 reproduces the book's
