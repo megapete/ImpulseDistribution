@@ -110,7 +110,7 @@ knows an *actual* operating voltage rather than a per-unit one; only the wound-i
 
 ## Shields and static rings from the design file (file versions 5 and 6)
 
-`PchBasePackage` reads design file versions 4 to 6 (`../Claude/DesignSheet/PCH_ExcelDesignFile_v5_v6_changes.txt`). A version 6
+`PchBasePackage` reads design file versions 4 to 6 (`~/Library/Mobile Documents/com~apple~CloudDocs/DesignSheet/PCH_ExcelDesignFile_v5_v6_changes.txt`). A version 6
 file gives each disc coil's **intershields**: turns per disc, the shield wire's bare radial dimension and its paper (two-sided,
 this program's convention too), and how many discs are shielded at the top and at the bottom. A version 5 file gives each coil's
 **static rings**: none, top only, or top and bottom. Opening a design puts both on the model, through the same paths the menu
